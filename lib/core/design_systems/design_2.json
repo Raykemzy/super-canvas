@@ -1,0 +1,460 @@
+{
+    "designSystem": {
+      "name": "Super Canvas Design System",
+      "version": "1.0.0",
+      "theme": {
+        "primary": "warm-luxury",
+        "style": "cinematic-glassmorphism",
+        "aesthetic": "aviation-premium"
+      },
+      "colorPalette": {
+        "background": {
+          "primary": "#2A1F1A",
+          "secondary": "#3D2F26",
+          "overlay": "rgba(42, 31, 26, 0.85)",
+          "card": "rgba(61, 47, 38, 0.7)",
+          "gradient_warm": "linear-gradient(135deg, #D4A574 0%, #8B6914 50%, #2A1F1A 100%)",
+          "gradient_sunset": "linear-gradient(180deg, #F4D03F 0%, #E67E22 50%, #2A1F1A 100%)"
+        },
+        "accent": {
+          "primary": "#D4A574",
+          "secondary": "#F39C12",
+          "gold": "#FFD700",
+          "bronze": "#CD7F32",
+          "warm_white": "#FFF8E1"
+        },
+        "neutral": {
+          "white": "#FFFFFF",
+          "light_gray": "#F5F5F5",
+          "medium_gray": "#CCCCCC",
+          "dark_gray": "#666666",
+          "charcoal": "#333333"
+        },
+        "semantic": {
+          "success": "#27AE60",
+          "warning": "#F39C12",
+          "error": "#E74C3C",
+          "info": "#3498DB"
+        },
+        "text": {
+          "primary": "#FFFFFF",
+          "secondary": "#F5F5F5",
+          "muted": "#CCCCCC",
+          "accent": "#D4A574",
+          "dark": "#2A1F1A"
+        }
+      },
+      "typography": {
+        "fontFamily": {
+          "primary": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif",
+          "display": "'SF Pro Display', -apple-system, sans-serif",
+          "body": "'SF Pro Text', -apple-system, sans-serif"
+        },
+        "fontSize": {
+          "xs": "12px",
+          "sm": "14px",
+          "base": "16px",
+          "lg": "18px",
+          "xl": "20px",
+          "2xl": "24px",
+          "3xl": "28px",
+          "4xl": "32px",
+          "5xl": "40px",
+          "6xl": "48px",
+          "hero": "56px"
+        },
+        "fontWeight": {
+          "light": 300,
+          "normal": 400,
+          "medium": 500,
+          "semibold": 600,
+          "bold": 700,
+          "heavy": 800
+        },
+        "letterSpacing": {
+          "tight": "-0.025em",
+          "normal": "0em",
+          "wide": "0.025em",
+          "wider": "0.05em"
+        }
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "32px",
+        "2xl": "48px",
+        "3xl": "64px",
+        "4xl": "80px",
+        "5xl": "96px"
+      },
+      "borderRadius": {
+        "none": "0px",
+        "sm": "8px",
+        "md": "12px",
+        "lg": "16px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "32px",
+        "full": "9999px"
+      },
+      "shadows": {
+        "soft": "0 2px 8px rgba(0, 0, 0, 0.1)",
+        "medium": "0 4px 16px rgba(0, 0, 0, 0.15)",
+        "strong": "0 8px 24px rgba(0, 0, 0, 0.2)",
+        "dramatic": "0 16px 48px rgba(0, 0, 0, 0.3)",
+        "glow_gold": "0 0 20px rgba(212, 165, 116, 0.3)",
+        "glow_warm": "0 0 30px rgba(243, 156, 18, 0.2)",
+        "inner_glow": "inset 0 1px 0 rgba(255, 255, 255, 0.1)"
+      },
+      "blur": {
+        "sm": "blur(4px)",
+        "md": "blur(8px)",
+        "lg": "blur(12px)",
+        "xl": "blur(16px)",
+        "2xl": "blur(24px)"
+      },
+      "components": {
+        "heroSection": {
+          "fullscreen": {
+            "height": "100vh",
+            "background": "linear-gradient(rgba(42, 31, 26, 0.3), rgba(42, 31, 26, 0.6))",
+            "backgroundSize": "cover",
+            "backgroundPosition": "center",
+            "display": "flex",
+            "flexDirection": "column",
+            "justifyContent": "space-between",
+            "position": "relative"
+          },
+          "content": {
+            "position": "absolute",
+            "bottom": "20%",
+            "left": "24px",
+            "right": "24px",
+            "zIndex": 2
+          },
+          "title": {
+            "fontSize": "40px",
+            "fontWeight": 700,
+            "color": "#FFFFFF",
+            "lineHeight": 1.2,
+            "marginBottom": "8px",
+            "textShadow": "0 2px 8px rgba(0, 0, 0, 0.5)"
+          },
+          "subtitle": {
+            "fontSize": "18px",
+            "fontWeight": 400,
+            "color": "#F5F5F5",
+            "lineHeight": 1.4,
+            "opacity": 0.9
+          }
+        },
+        "cards": {
+          "glass": {
+            "background": "rgba(255, 255, 255, 0.15)",
+            "backdropFilter": "blur(12px)",
+            "border": "1px solid rgba(255, 255, 255, 0.2)",
+            "borderRadius": "20px",
+            "padding": "20px",
+            "boxShadow": "0 8px 24px rgba(0, 0, 0, 0.15)"
+          },
+          "fleet_item": {
+            "background": "rgba(61, 47, 38, 0.8)",
+            "backdropFilter": "blur(16px)",
+            "borderRadius": "24px",
+            "overflow": "hidden",
+            "marginBottom": "16px",
+            "boxShadow": "0 8px 32px rgba(0, 0, 0, 0.2)"
+          },
+          "specs_card": {
+            "background": "rgba(255, 255, 255, 0.95)",
+            "borderRadius": "24px",
+            "padding": "24px",
+            "marginHorizontal": "24px",
+            "marginBottom": "16px",
+            "boxShadow": "0 4px 20px rgba(0, 0, 0, 0.1)"
+          },
+          "pricing_card": {
+            "background": "rgba(42, 31, 26, 0.9)",
+            "backdropFilter": "blur(16px)",
+            "borderRadius": "20px",
+            "padding": "20px",
+            "marginHorizontal": "24px",
+            "border": "1px solid rgba(212, 165, 116, 0.3)"
+          }
+        },
+        "buttons": {
+          "primary": {
+            "background": "#FFFFFF",
+            "color": "#2A1F1A",
+            "fontSize": "16px",
+            "fontWeight": 600,
+            "padding": "16px 32px",
+            "borderRadius": "50px",
+            "border": "none",
+            "boxShadow": "0 4px 16px rgba(0, 0, 0, 0.2)",
+            "transition": "all 0.3s ease"
+          },
+          "secondary": {
+            "background": "transparent",
+            "color": "#FFFFFF",
+            "fontSize": "16px",
+            "fontWeight": 500,
+            "padding": "16px 32px",
+            "borderRadius": "50px",
+            "border": "2px solid rgba(255, 255, 255, 0.3)",
+            "backdropFilter": "blur(8px)",
+            "transition": "all 0.3s ease"
+          },
+          "floating": {
+            "background": "#FFFFFF",
+            "color": "#2A1F1A",
+            "width": "56px",
+            "height": "56px",
+            "borderRadius": "50%",
+            "border": "none",
+            "boxShadow": "0 4px 20px rgba(0, 0, 0, 0.15)",
+            "display": "flex",
+            "alignItems": "center",
+            "justifyContent": "center"
+          },
+          "cta": {
+            "background": "rgba(42, 31, 26, 0.9)",
+            "color": "#FFFFFF",
+            "fontSize": "18px",
+            "fontWeight": 600,
+            "padding": "20px 40px",
+            "borderRadius": "16px",
+            "border": "1px solid rgba(212, 165, 116, 0.5)",
+            "backdropFilter": "blur(12px)",
+            "boxShadow": "0 0 20px rgba(212, 165, 116, 0.2)"
+          }
+        },
+        "navigation": {
+          "statusBar": {
+            "style": "light",
+            "backgroundColor": "transparent"
+          },
+          "header": {
+            "background": "transparent",
+            "height": "60px",
+            "padding": "0 24px",
+            "display": "flex",
+            "alignItems": "center",
+            "justifyContent": "space-between",
+            "position": "absolute",
+            "top": "44px",
+            "left": 0,
+            "right": 0,
+            "zIndex": 10
+          },
+          "tabBar": {
+            "background": "rgba(255, 255, 255, 0.9)",
+            "backdropFilter": "blur(20px)",
+            "height": "88px",
+            "padding": "16px 24px 34px",
+            "borderTopLeftRadius": "24px",
+            "borderTopRightRadius": "24px"
+          }
+        },
+        "inputs": {
+          "searchBar": {
+            "background": "rgba(245, 245, 245, 0.9)",
+            "backdropFilter": "blur(8px)",
+            "borderRadius": "24px",
+            "padding": "12px 20px",
+            "fontSize": "16px",
+            "color": "#666666",
+            "border": "none",
+            "boxShadow": "inset 0 2px 4px rgba(0, 0, 0, 0.05)"
+          }
+        },
+        "overlays": {
+          "image_overlay": {
+            "background": "linear-gradient(transparent 0%, rgba(0, 0, 0, 0.3) 70%, rgba(0, 0, 0, 0.7) 100%)",
+            "position": "absolute",
+            "top": 0,
+            "left": 0,
+            "right": 0,
+            "bottom": 0,
+            "zIndex": 1
+          },
+          "content_overlay": {
+            "background": "rgba(42, 31, 26, 0.85)",
+            "backdropFilter": "blur(16px)",
+            "position": "absolute",
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "padding": "32px 24px 24px",
+            "borderTopLeftRadius": "24px",
+            "borderTopRightRadius": "24px"
+          }
+        },
+        "typography_components": {
+          "price": {
+            "fontSize": "28px",
+            "fontWeight": 700,
+            "color": "#FFFFFF",
+            "marginBottom": "4px"
+          },
+          "model_name": {
+            "fontSize": "24px",
+            "fontWeight": 700,
+            "color": "#FFFFFF",
+            "marginBottom": "8px"
+          },
+          "description": {
+            "fontSize": "14px",
+            "fontWeight": 400,
+            "color": "#CCCCCC",
+            "lineHeight": 1.5
+          },
+          "spec_label": {
+            "fontSize": "14px",
+            "fontWeight": 500,
+            "color": "#666666",
+            "marginBottom": "4px"
+          },
+          "spec_value": {
+            "fontSize": "20px",
+            "fontWeight": 700,
+            "color": "#2A1F1A",
+            "marginBottom": "16px"
+          }
+        },
+        "icons": {
+          "size": {
+            "xs": "12px",
+            "sm": "16px",
+            "md": "20px",
+            "lg": "24px",
+            "xl": "32px",
+            "2xl": "40px"
+          },
+          "style": {
+            "color": "#FFFFFF",
+            "strokeWidth": "2px"
+          },
+          "interactive": {
+            "background": "rgba(255, 255, 255, 0.2)",
+            "borderRadius": "50%",
+            "padding": "8px",
+            "backdropFilter": "blur(8px)"
+          }
+        },
+        "avatars": {
+          "user": {
+            "width": "40px",
+            "height": "40px",
+            "borderRadius": "50%",
+            "border": "2px solid rgba(255, 255, 255, 0.3)",
+            "overflow": "hidden"
+          }
+        },
+        "dividers": {
+          "horizontal": {
+            "height": "1px",
+            "background": "rgba(255, 255, 255, 0.2)",
+            "margin": "24px 0"
+          }
+        }
+      },
+      "layout": {
+        "screen": {
+          "background": "#2A1F1A",
+          "minHeight": "100vh"
+        },
+        "container": {
+          "padding": "0 24px",
+          "maxWidth": "100%"
+        },
+        "safeArea": {
+          "paddingTop": "env(safe-area-inset-top)",
+          "paddingBottom": "env(safe-area-inset-bottom)"
+        },
+        "section": {
+          "marginBottom": "32px"
+        }
+      },
+      "animations": {
+        "transitions": {
+          "default": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+          "fast": "all 0.2s ease-out",
+          "slow": "all 0.5s ease-in-out",
+          "spring": "all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1)"
+        },
+        "hover": {
+          "scale": "transform: scale(1.02)",
+          "shadow": "box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25)",
+          "brightness": "filter: brightness(1.1)"
+        },
+        "press": {
+          "scale": "transform: scale(0.98)",
+          "opacity": "opacity: 0.8"
+        },
+        "parallax": {
+          "transform": "translateY(var(--scroll-offset))"
+        }
+      },
+      "effects": {
+        "glassmorphism": {
+          "background": "rgba(255, 255, 255, 0.15)",
+          "backdropFilter": "blur(12px) saturate(180%)",
+          "border": "1px solid rgba(255, 255, 255, 0.2)"
+        },
+        "warm_glow": {
+          "boxShadow": "0 0 40px rgba(212, 165, 116, 0.3)"
+        },
+        "cinematic_overlay": {
+          "background": "linear-gradient(rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.4) 100%)"
+        }
+      },
+      "patterns": {
+        "hero_layout": {
+          "structure": "fullscreen_image_with_overlay_content",
+          "content_position": "bottom_left",
+          "overlay_strength": "medium",
+          "text_treatment": "large_bold_white_with_shadow"
+        },
+        "fleet_browsing": {
+          "layout": "vertical_card_stack",
+          "card_style": "glass_overlay_on_image",
+          "content_hierarchy": "image_dominant_with_specs_overlay"
+        },
+        "detail_view": {
+          "layout": "hero_image_with_floating_specs",
+          "specs_treatment": "white_card_with_clean_typography",
+          "cta_placement": "sticky_bottom"
+        },
+        "visual_hierarchy": {
+          "primary": "large_white_text_on_dark_background",
+          "secondary": "medium_gray_text_supporting",
+          "accent": "gold_highlights_for_premium_elements",
+          "pricing": "large_bold_numbers_with_currency"
+        }
+      },
+      "breakpoints": {
+        "mobile": {
+          "min": "0px",
+          "max": "767px"
+        },
+        "tablet": {
+          "min": "768px",
+          "max": "1023px"
+        },
+        "desktop": {
+          "min": "1024px"
+        }
+      },
+      "designPrinciples": {
+        "luxury_aesthetic": "Use warm gold accents and premium materials to convey high-end aviation experience",
+        "cinematic_presentation": "Leverage full-screen imagery with dramatic overlays to showcase aircraft",
+        "information_clarity": "Present technical specifications in clean, scannable format with clear hierarchy",
+        "trust_building": "Use professional photography and precise details to build confidence in safety",
+        "premium_interactions": "Implement smooth animations and glassmorphism effects for tactile luxury feel",
+        "visual_storytelling": "Let dramatic aircraft imagery drive emotional connection before presenting facts"
+      }
+    }
+  }
